@@ -27,6 +27,9 @@ cybersecurity, and artificial intelligence.
 ## 🏅 Certifications
 
 - CompTIA Security+
+
+## Repo's 🛻
+https://github.com/evanvlol/python_notes
   
 
 <!--
