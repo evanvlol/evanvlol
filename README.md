@@ -1,8 +1,8 @@
-### Hello👋🏄‍♂️
+# Hello👋🏄‍♂️
 
-# 👋 About Me
+## 👋 About Me
 
-Computer Science student interested in software engineering,
+First year Computer Science student interested in software engineering,
 cybersecurity, and artificial intelligence.
 
 ## 🌐 Tech-Related Interests
