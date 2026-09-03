@@ -1,4 +1,27 @@
-## Hi there 👋
+### Hello👋🏄‍♂️
+
+# 👋 About Me
+
+Computer Science student interested in software engineering,
+cybersecurity, and artificial intelligence.
+
+## 🌐 Tech-Related Interests
+
+- Software Engineering
+- Penetration Testing & Cybersecurity
+- Artificial Intelligence / Machine Learning
+- Malware Analysis & Reverse Engineering
+- Networking
+- Data Structures & Algorithms
+
+## 📜 Tech Stack
+
+Python | Java | Linux
+
+## 🏅 Certifications
+
+- CompTIA Security+
+  
 
 <!--
 **evanvlol/evanvlol** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +37,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
