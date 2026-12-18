@@ -1,4 +1,4 @@
-# Yoooo👋🏄‍♂️
+# Hello!👋🏄‍♂️
 
 ## 👋 About Me
 
@@ -27,8 +27,6 @@ cybersecurity, and artificial intelligence.
 
 ![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-EA1D25?style=for-the-badge&logo=comptia&logoColor=white)
 
-## Repo's 🛻
-https://github.com/evanvlol/python_notes
   
 
 <!--
