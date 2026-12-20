@@ -10,7 +10,6 @@ cybersecurity, and artificial intelligence.
 - Software Engineering
 - Penetration Testing & Cybersecurity
 - Artificial Intelligence / Machine Learning
-- Malware Analysis & Reverse Engineering
 - Networking
 - Data Structures & Algorithms
 
