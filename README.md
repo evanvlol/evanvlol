@@ -3,7 +3,9 @@
 ## 👋 About Me
 
 First year Computer Science student interested in software engineering,
-cybersecurity, and artificial intelligence.
+cybersecurity, and artificial intelligence. Check out my portfolio!!
+
+https://evanmobley.dev
 
 ## 🌐 Tech-Related Interests
 
